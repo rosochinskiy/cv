@@ -1,8 +1,8 @@
 # Mikhail Rosochinskiy
 
-**Performance Marketing & Marketing Analytics**
+**Performance Marketing & Tracking Engineer**
 
-Paid acquisition, conversion tracking and reporting automation.
+Paid acquisition, server-side tracking and CRM offline conversions.
 
 - [CV text](CV.md)
 - [Download PDF](Mikhail-Rosochinskiy-CV.pdf)
